@@ -12,6 +12,9 @@
     "directory": "packages/cli"
   },
   "homepage": "https://github.com/guanghechen/node-scaffolds/tree/@guanghechen/cli@1.0.8/packages/cli#readme",
+  "bugs": {
+    "url": "https://github.com/guanghechen/node-scaffolds/issues"
+  },
   "keywords": [
     "command line utilities"
   ],
