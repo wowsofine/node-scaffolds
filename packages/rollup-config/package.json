@@ -12,6 +12,9 @@
     "directory": "packages/rollup-config"
   },
   "homepage": "https://github.com/guanghechen/node-scaffolds/tree/@guanghechen/rollup-config@6.0.11/packages/rollup-config#readme",
+  "bugs": {
+    "url": "https://github.com/guanghechen/node-scaffolds/issues"
+  },
   "keywords": [
     "rollup",
     "typescript"
